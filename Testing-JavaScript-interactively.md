@@ -4,7 +4,7 @@ I showed you how to open the Development Tools JavaScript Console in a browser t
 2. (Optional:) Navigate to `about:blank` to create an empty page
 3. Open the Development Tools at the console pane: Ctrl-Shift-I
 
-You can run a similar console in a Terminal window, simply by running the command `node`. 
+**You can run a similar console in a Terminal window, simply by running the command `node`.**
 
 [Here is a more complete description](https://www.tutorialsteacher.com/nodejs/nodejs-console-repl) of the Read-Eval*-Print-Loop environment, or REPL.
 
