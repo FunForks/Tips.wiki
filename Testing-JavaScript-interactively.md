@@ -15,4 +15,4 @@ Some of advantages of using the browser console are rather than the Terminal REP
 3. **Mouse-friendly interface**: You can use the mouse to place the cursor where you want to insert text. (In the Terminal, you can only move the insertion point with the arrow keys.)
 4. **Access to the DOM**: you can use functions like `document.querySelectorAll(".myClassName")` to get access to DOM elements on the current page
 
-*"Eval" is programmer-speak for "evaluate", meaning "calculate the value of an expression"
+*"Eval" is programmer-speak for "evaluate", meaning "calculate the value of an expression".
