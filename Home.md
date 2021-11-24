@@ -7,6 +7,7 @@
 1. [Testing JavaScript interactively](https://github.com/DCIForks/E07/wiki/Testing-JavaScript-interactively)
 2. [Arrays and array methods](https://github.com/DCIForks/E07/wiki/Arrays)
 3. [Strings and string methods](https://github.com/DCIForks/E07/wiki/Strings)
+4. [Loops](https://github.com/DCIForks/E07/wiki/Loops)
 
 
 # Extra-curricula Concepts
