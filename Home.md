@@ -5,6 +5,8 @@
 
 # JavaScript
 1. [Testing JavaScript interactively](https://github.com/DCIForks/E07/wiki/Testing-JavaScript-interactively)
+2. [Arrays and array methods](https://github.com/DCIForks/E07/wiki/Arrays)
+
 
 # Extra-curricula Concepts
 ## Best practices
