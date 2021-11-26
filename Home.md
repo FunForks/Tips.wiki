@@ -9,6 +9,8 @@
 3. [Loops](https://github.com/DCIForks/E07/wiki/Loops)
 4. [The Math object](https://github.com/DCIForks/E07/wiki/Math)
 5. [Strings and string methods](https://github.com/DCIForks/E07/wiki/Strings)
+6. [Differences between Arrow Functions and Regular Functions](https://dmitripavlutin.com/differences-between-arrow-and-regular-functions/)
+7. [Different ways of creating an object](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/)
 
 # CSS
 1. [CSS Resources](https://github.com/DCIForks/E07/wiki/CSS-Resources)
