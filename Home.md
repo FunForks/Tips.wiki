@@ -22,5 +22,6 @@
 1. [Test Driven Development](https://github.com/DCIForks/E07/wiki/Test-Driven-Development)
 
 ## Using the Terminal
-1. [Creating custom commands](https://github.com/DCIForks/E07/wiki/Creating-custom-commands-in-the-Terminal)  
-2. [Grep](https://github.com/DCIForks/E07/wiki/Grep-Tutorial)  
+1. [🔗Bash keyboard shortcuts](https://gist.github.com/tuxfight3r/60051ac67c5f0445efee)
+2. [Creating custom commands](https://github.com/DCIForks/E07/wiki/Creating-custom-commands-in-the-Terminal)  
+3. [Grep](https://github.com/DCIForks/E07/wiki/Grep-Tutorial)  
