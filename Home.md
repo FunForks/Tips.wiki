@@ -16,6 +16,8 @@
 1. [CSS Resources](https://github.com/DCIForks/E07/wiki/CSS-Resources)
 
 # Extra-curricula Concepts
+## Advanced Techniques
+1. [Regular Expressions](https://github.com/DCIForks/E07/wiki/Regular-Expressions)
 ## Best practices
 1. [Test Driven Development](https://github.com/DCIForks/E07/wiki/Test-Driven-Development)
 
