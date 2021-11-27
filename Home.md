@@ -15,6 +15,9 @@
 # CSS
 1. [CSS Resources](https://github.com/DCIForks/E07/wiki/CSS-Resources)
 
+# Challenges
+1. [🔗Sites for practising your skills](https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/)
+
 # Extra-curricula Concepts
 ## Advanced Techniques
 1. [Regular Expressions](https://github.com/DCIForks/E07/wiki/Regular-Expressions)
