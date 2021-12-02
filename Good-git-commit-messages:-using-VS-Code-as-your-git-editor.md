@@ -1,9 +1,13 @@
 Here is an explanation of the trick I showed you for using VS Code as the editor when you make a commit.
 
 You first need to run the following command in your terminal:
+
 `git config --global core.editor "code --wait"`
+
 Then when you make a commit, you simply run...
+
 `git commit`
+
 ... without any other arguments.
 
 A file will be created at `.git/COMMIT_EDITMSG` and opened for you in VS Code. The actual commit will not occur until you close this file. The commit will be cancelled if you do one of the following:
