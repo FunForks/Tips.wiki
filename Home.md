@@ -15,6 +15,13 @@
 # CSS
 1. [CSS Resources](https://github.com/DCIForks/E07/wiki/CSS-Resources)
 
+# Exam preparation 
+## Programming Basics: advanced
+1. [Concepts](https://github.com/DCIForks/E07/wiki/Programming-Basics:-advanced-exam)
+2. Mock exam
+   * [E07-1](https://classroom.github.com/a/6P2_kZ1I) 
+   * [E07-2](https://classroom.github.com/a/CcX8PGYn)
+
 # Challenges
 1. [🔗Sites for practising your skills](https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/)
 
