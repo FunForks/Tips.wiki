@@ -62,7 +62,7 @@ You should have no difficulty with the Progamming Basics: advanced exam if you a
 * [`trim`: returns string minus leading and trailing whitespace](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/Trim)
 
 ### String operators
-* [`[..."string]`: similar to "string".split()](https://www.samanthaming.com/tidbits/12-split-string-using-spread/)
+* [`[..."string"]`: similar to "string".split()](https://www.samanthaming.com/tidbits/12-split-string-using-spread/)
 * [`+`: concatenates strings (and numbers to strings)](https://masteringjs.io/tutorials/fundamentals/string-concat)
 * [`string[index]`: returns character at `index`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String#character_access)
 
