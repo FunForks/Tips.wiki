@@ -22,6 +22,16 @@
    * [E07-1](https://classroom.github.com/a/6P2_kZ1I) 
    * [E07-2](https://classroom.github.com/a/CcX8PGYn)
 
+# Productivity
+## Virtual Studio Code
+1. [🔗Using and creating snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
+2. [🔗Multiple cursors](https://code.visualstudio.com/docs/getstarted/tips-and-tricks#_multi-cursor-selection)
+
+## Emmet
+1. [🔗Using and creating abbreviations](https://code.visualstudio.com/docs/editor/emmet
+)
+2. [🔗Cheat sheet](https://docs.emmet.io/cheat-sheet/)
+
 # Challenges
 1. [🔗Sites for practising your skills](https://www.freecodecamp.org/news/the-8-most-popular-coding-challenge-websites-of-2020/)
 
