@@ -24,8 +24,11 @@
 
 # Productivity
 ## Virtual Studio Code
-1. [🔗Using and creating snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
-2. [🔗Multiple cursors](https://code.visualstudio.com/docs/getstarted/tips-and-tricks#_multi-cursor-selection)
+1. [🔗Editing tricks in Visual Studio Code](https://code.visualstudio.com/docs/editor/codebasics)
+2. [🔗Using and creating snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
+3. [🔗Multiple cursors](https://code.visualstudio.com/docs/getstarted/tips-and-tricks#_multi-cursor-selection)
+4. [🔗Debugging in Visual Studio Code](https://code.visualstudio.com/docs/editor/debugging)
+# Using VS Code
 
 ## Emmet
 1. [🔗Using and creating abbreviations](https://code.visualstudio.com/docs/editor/emmet
@@ -44,4 +47,4 @@
 ## Using the Terminal
 1. [🔗Bash keyboard shortcuts](https://gist.github.com/tuxfight3r/60051ac67c5f0445efee)
 2. [Creating custom commands](https://github.com/DCIForks/E07/wiki/Creating-custom-commands-in-the-Terminal)  
-3. [Grep](https://github.com/DCIForks/E07/wiki/Grep-Tutorial)  
+3. [Grep](https://github.com/DCIForks/E07/wiki/Grep-Tutorial) 
