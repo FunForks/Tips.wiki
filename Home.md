@@ -43,6 +43,8 @@
 1. [Regular Expressions](https://github.com/DCIForks/E07/wiki/Regular-Expressions)
 ## Best practices
 1. [Test Driven Development](https://github.com/DCIForks/E07/wiki/Test-Driven-Development)
+## Debugging a site on your smartphone
+1. [Debugging a site on Android](https://github.com/DCIForks/E07/wiki/Debug-with-Android-phone)
 
 ## Using the Terminal
 1. [🔗Bash keyboard shortcuts](https://gist.github.com/tuxfight3r/60051ac67c5f0445efee)
