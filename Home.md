@@ -41,6 +41,7 @@
 # Extra-curricula Concepts
 ## Advanced Techniques
 1. [Regular Expressions](https://github.com/DCIForks/E07/wiki/Regular-Expressions)
+2. [Dragging and Dropping: vanilla JavaScript[(https://github.com/blackslate/draggable/) (
 ## Best practices
 1. [Test Driven Development](https://github.com/DCIForks/E07/wiki/Test-Driven-Development)
 ## Debugging a site on your smartphone
