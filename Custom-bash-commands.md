@@ -28,7 +28,7 @@
 
 
 # Shortcut to open this file in an editor window
-alias addalias='code ~/.bash_aliases'
+alias addalias='code ~/.bashrc'
 
 
 # The items in the .bashrc file are loaded once when
