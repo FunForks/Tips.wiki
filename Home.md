@@ -1,7 +1,8 @@
 **Welcome to the E07 wiki!**
 
 # git and GitHub
-1. [Writing good `git commit` messages](https://github.com/DCIForks/E07/wiki/Good-git-commit-messages:-using-VS-Code-as-your-git-editor)
+1. [Connecting to GitHub by SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
+2. [Writing good `git commit` messages](https://github.com/DCIForks/E07/wiki/Good-git-commit-messages:-using-VS-Code-as-your-git-editor)
 
 # JavaScript
 1. [Testing JavaScript interactively](https://github.com/DCIForks/E07/wiki/Testing-JavaScript-interactively)
