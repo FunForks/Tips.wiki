@@ -23,8 +23,8 @@
    * [E07-1](https://classroom.github.com/a/6P2_kZ1I) 
    * [E07-2](https://classroom.github.com/a/CcX8PGYn)
 
-# Productivity
-## Virtual Studio Code
+# Virtual Studio Code
+## Productivity
 1. [🔗Editing tricks in Visual Studio Code](https://code.visualstudio.com/docs/editor/codebasics)
 2. [🔗Using and creating snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 3. [🔗Multiple cursors](https://code.visualstudio.com/docs/getstarted/tips-and-tricks#_multi-cursor-selection)
