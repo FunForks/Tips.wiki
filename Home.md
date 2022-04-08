@@ -29,7 +29,6 @@
 2. [🔗Using and creating snippets](https://code.visualstudio.com/docs/editor/userdefinedsnippets)
 3. [🔗Multiple cursors](https://code.visualstudio.com/docs/getstarted/tips-and-tricks#_multi-cursor-selection)
 4. [🔗Debugging in Visual Studio Code](https://code.visualstudio.com/docs/editor/debugging)
-# Using VS Code
 
 ## Emmet
 1. [🔗Using and creating abbreviations](https://code.visualstudio.com/docs/editor/emmet
