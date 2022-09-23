@@ -9,7 +9,7 @@ You should have no difficulty with the Progamming Basics: advanced exam if you a
 
 ## Objects
 * [Creating objects](https://www.freecodecamp.org/news/a-complete-guide-to-creating-objects-in-javascript-b0e2450655e8/)
-* [`Obect.fromEntries`: create an object from an array of key-value pairs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/fromEntries) (This is the reverse of the `entries` method below.)
+* [`Object.fromEntries`: create an object from an array of key-value pairs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/fromEntries) (This is the reverse of the `entries` method below.)
 ### Creating an array from an object:
   * [`keys`: returns an array of keys](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys)
   * [`values`: returns an array of values](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/values)
