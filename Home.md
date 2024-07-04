@@ -3,6 +3,7 @@
 # git and GitHub
 1. [Connecting to GitHub by SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 2. [Writing good `git commit` messages](https://github.com/FunForks/E07/wiki/Good-git-commit-messages:-using-VS-Code-as-your-git-editor)
+3. [Configuring Git](https://www.atlassian.com/git/tutorials/setting-up-a-repository/git-config)
 
 # JavaScript
 1. [Testing JavaScript interactively](https://github.com/FunForks/E07/wiki/Testing-JavaScript-interactively)
