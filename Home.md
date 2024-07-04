@@ -49,4 +49,5 @@
 1. [Shortcuts to use in the Terminal](https://raw.githubusercontent.com/fliptheweb/bash-shortcuts-cheat-sheet/master/moving_cli.png)
 2. [🔗Bash keyboard shortcuts](https://gist.github.com/tuxfight3r/60051ac67c5f0445efee)
 3. [Creating custom commands](https://github.com/FunForks/E07/wiki/Creating-custom-commands-in-the-Terminal)  
-4. [Grep](https://github.com/FunForks/E07/wiki/Grep-Tutorial) 
+4. [Grep](https://github.com/FunForks/E07/wiki/Grep-Tutorial)  
+5. [Git Aliases](https://github.com/FunForks/Tips/wiki/Git-aliases)
