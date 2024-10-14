@@ -1,5 +1,3 @@
-**Welcome to the E07 wiki!**
-
 # git and GitHub
 1. [Connecting to GitHub by SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh)
 2. [Writing good `git commit` messages](https://github.com/FunForks/E07/wiki/Good-git-commit-messages:-using-VS-Code-as-your-git-editor)
